@@ -26,8 +26,8 @@ function draw() {
   // Platforms
   noStroke();
   fill("brown");
-  rect(10, 30, 800, 100);
-  rect(10, 380, 800, 200);
+  rect(10, 30, 1400, 100);
+  rect(10, 380, 1400, 200);
 
   let fourthColumnX = w * 6;
 
